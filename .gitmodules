@@ -17,3 +17,6 @@
 [submodule "examples/quanttide-algorithm-lab"]
 	path = examples/quanttide-algorithm-lab
 	url = https://github.com/quanttide/quanttide-algorithm-lab.git
+[submodule "data/journal"]
+	path = data/journal
+	url = https://github.com/quanttide/quanttide-journal-of-algorithm-engineering.git

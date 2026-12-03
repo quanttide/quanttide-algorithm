@@ -23,6 +23,7 @@ quanttide-algorithm 是量潮知识管理体系中的算法工程模块，专注
 | `data/context` | 算法工程语境 (git submodule → quanttide-context-of-algorithm-engineering) |
 | `data/intention` | 算法工程意图 (git submodule → quanttide-intention-of-algorithm-engineering) |
 | `data/insight` | 算法工程洞察 (git submodule → quanttide-insight-of-algorithm-engineering) |
+| `data/journal` | 算法工程日志，原始结论落 `default/` (git submodule → quanttide-journal-of-algorithm-engineering) |
 | `data/profile` | 算法工程档案 (git submodule → quanttide-profile-of-algorithm-engineering) |
 | `examples/quanttide-algorithm-lab` | 算法工程实验室 (git submodule → quanttide-algorithm-lab) |
 

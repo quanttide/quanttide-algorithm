@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- 挂载 `data/journal`（quanttide-journal-of-algorithm-engineering）：原始结论落 `default/`
+
 ### 新增
 
 - 注册子模块：`data/profile`（算法工程档案，quanttide-profile-of-algorithm-engineering），收录首个资产档案：资产分类器
